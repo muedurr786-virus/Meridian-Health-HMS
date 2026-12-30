@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Health HMS",
+  "description": "Role-based Hospital Management System with PostgreSQL persistence for Admins, Staff, Nurses, Doctors, Teachers, and Patients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
